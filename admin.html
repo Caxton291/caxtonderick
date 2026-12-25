@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+  <title>Caxton Portfolio | Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header"><nav class="nav wrap"><a class="brand" href="index.html">CAXTON DERICK<span class="brand-light">.</span></a><a class="back-top" href="index.html">View website ↗</a></nav></header>
+  <main class="wrap admin-main">
+    <div class="section-heading"><p class="eyebrow">PRIVATE AREA</p><h1>Portfolio <span class="muted">dashboard.</span></h1><p class="section-subtitle">Manage client reviews and incoming project requests.</p></div>
+    <section class="admin-panel" id="login-panel">
+      <h2>Admin sign in</h2>
+      <form id="login-form" class="site-form">
+        <label>Email address<input type="email" id="admin-email" autocomplete="username" required></label>
+        <label>Password<input type="password" id="admin-password" autocomplete="current-password" required></label>
+        <button class="button button-primary form-submit" type="submit">Sign in</button>
+        <p class="form-small" id="login-message">Use the admin account you create in Supabase Authentication.</p>
+      </form>
+    </section>
+    <section id="dashboard-panel" hidden>
+      <div class="admin-toolbar"><div><h2>Management</h2><p class="form-small" id="admin-user"></p></div><button class="button button-quiet" id="logout-button" type="button">Sign out</button></div>
+      <div class="admin-stats" id="admin-stats"></div>
+      <section class="admin-panel"><h2>Client reviews</h2><div id="admin-reviews" class="admin-list">Loading…</div></section>
+      <section class="admin-panel"><h2>Work requests</h2><div id="admin-requests" class="admin-list">Loading…</div></section>
+    </section>
+    <p class="admin-warning">Keep this page private. Do not share your admin login. Never place a Supabase service-role key in website files.</p>
+  </main>
+</body>
+</html>
